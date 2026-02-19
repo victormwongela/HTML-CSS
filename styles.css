@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+#hero{
+    width: 100%;
+    height: 100vh;
+    background-image: url("hacker.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+#hero::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color:black;
+    opacity: 0.6;
+    z-index: -1;
+}
+.hero-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+}
+.hero-container h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero-container a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:transparent;
+    color: crimson;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+   border: 2px solid crimson;
+   text-transform: uppercase;
+}
+.hero-container a:hover{
+    background-color: crimson;
+    color: white;
+}
+#services{
+    padding: 60px 20px;
+    background-color: white;
+}
+.service-container{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+.service-top{
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.service-top h2{
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 300;
+
+}
+span{
+    color: crimson;
+}
+.service-top p{
+    font-size: 16px;
+    color: #555;
+}
+.service-box1{
+    display: block;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    border: 10px;
+}
+.service-bottom{
+    margin-top: 15px;
+    border-radius: 30px;
+}
